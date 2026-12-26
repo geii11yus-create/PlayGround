@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1, user-scalable=no" />
+  <title>3D Mini GTA</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="game"></canvas>
+  <div id="vignette"></div>
+  <div id="hud">
+    <div class="top-left">
+      <div id="mission" class="panel"><span class="label">MISSION</span><b id="missionTitle">Collect the packages</b><div id="missionProgress">0 / 5</div></div>
+    </div>
+    <div class="top-right">
+      <div id="money">$000000</div>
+      <div id="wanted"><span>WANTED</span><div id="stars">☆ ☆ ☆ ☆ ☆</div></div>
+    </div>
+    <div id="healthWrap"><div id="healthBar"></div><span>♥</span></div>
+  </div>
+  <div id="crosshair"></div>
+  <div id="damageFlash"></div>
+  <div id="startScreen" class="overlay">
+    <div class="logo"><span>3D</span><strong>MINI GTA</strong></div>
+    <p>Neon City Chaos</p>
+    <button id="startBtn">ENTER CITY</button>
+    <div class="controls">WASD / ARROWS · MOUSE · SPACE · E</div>
+  </div>
+  <div id="gameOver" class="overlay hidden">
+    <div class="logo"><strong>WASTED</strong></div>
+    <p id="finalText">The city got you.</p>
+    <button id="restartBtn">TRY AGAIN</button>
+  </div>
+  <div id="mobileControls">
+    <div id="joystick"><div id="stick"></div></div>
+    <button id="shootBtn">●</button>
+  </div>
+  <script src="game.js"></script>
+</body>
+</html>

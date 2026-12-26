@@ -1,0 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=Black+Ops+One&family=Russo+One&display=swap');
+* { box-sizing: border-box; }
+html, body { width:100%; height:100%; margin:0; overflow:hidden; background:#5cb0d9; font-family:'Russo One', sans-serif; }
+#game { width:100%; height:100%; display:block; }
+#vignette { position:absolute; inset:0; pointer-events:none; box-shadow:inset 0 0 180px rgba(12,18,28,.28); }
+#hud { position:absolute; inset:0; pointer-events:none; color:white; text-shadow:2px 2px 0 #111; }
+.top-left { position:absolute; left:22px; top:18px; }
+.top-right { position:absolute; right:22px; top:18px; text-align:right; }
+.panel { background:rgba(8,12,18,.7); border-left:4px solid #ffd800; padding:10px 14px; min-width:220px; backdrop-filter:blur(4px); }
+.label { color:#ffd800; display:block; font-size:11px; letter-spacing:3px; margin-bottom:3px; }
+#mission b { font-size:16px; }
+#missionProgress { color:#b9c8d3; margin-top:5px; font-size:13px; }
+#money { color:#7ee787; font-size:30px; letter-spacing:1px; }
+#wanted span { color:#b9c8d3; font-size:10px; letter-spacing:3px; }
+#stars { color:#ffd800; font-size:23px; letter-spacing:1px; }
+#healthWrap { position:absolute; left:22px; bottom:22px; width:210px; height:24px; background:rgba(8,12,18,.8); border:2px solid white; padding:3px; }
+#healthWrap span { position:absolute; right:-24px; top:-5px; color:#ff4d55; font-size:24px; }
+#healthBar { height:100%; width:100%; background:linear-gradient(90deg,#ff4149,#ff8a38); transition:width .2s; }
+#crosshair { position:absolute; width:14px; height:14px; left:50%; top:50%; margin:-7px; border:2px solid rgba(255,255,255,.85); border-radius:50%; opacity:.7; }
+#crosshair:before,#crosshair:after { content:''; position:absolute; background:white; }
+#crosshair:before { width:4px;height:1px;left:3px;top:5px; }
+#crosshair:after { width:1px;height:4px;left:5px;top:3px; }
+.overlay { position:absolute; inset:0; z-index:20; display:flex; flex-direction:column; align-items:center; justify-content:center; background:linear-gradient(135deg,rgba(20,43,61,.62),rgba(90,25,35,.72)); color:white; text-align:center; transition:.25s; }
+.overlay.hidden { opacity:0; pointer-events:none; }
+.logo { font-family:'Black Ops One',Impact,sans-serif; font-size:72px; line-height:.82; transform:rotate(-4deg); text-shadow:5px 7px 0 #161616,-3px -3px 0 #f7b500; }
+.logo span { display:block; color:#ffd800; font-size:34px; letter-spacing:12px; margin-left:12px; }
+.overlay p { letter-spacing:5px; text-transform:uppercase; margin:24px 0 20px; }
+.overlay button { border:0; background:#ffd800; color:#181818; font-family:'Russo One'; font-size:18px; padding:15px 35px; box-shadow:6px 7px 0 #111; cursor:pointer; }
+.overlay button:active { transform:translate(4px,4px); box-shadow:2px 3px 0 #111; }
+.controls { margin-top:26px; color:#d0d7dc; font-size:11px; }
+#damageFlash { position:absolute; inset:0; background:#e62d32; opacity:0; pointer-events:none; transition:opacity .12s; }
+#gameOver { background:rgba(35,8,10,.82); }
+#mobileControls { display:none; position:absolute; inset:0; pointer-events:none; }
+#joystick { position:absolute; left:24px; bottom:32px; width:130px;height:130px;border-radius:50%;background:rgba(255,255,255,.12);border:2px solid rgba(255,255,255,.25);pointer-events:auto; }
+#stick { position:absolute; width:58px;height:58px;border-radius:50%;left:36px;top:36px;background:rgba(255,255,255,.28); }
+#shootBtn { position:absolute; right:28px; bottom:40px; width:86px;height:86px;border-radius:50%;border:3px solid rgba(255,255,255,.7);background:rgba(220,48,48,.58);color:white;font-size:28px;pointer-events:auto; }
+@media (pointer:coarse), (max-width:900px) { #mobileControls { display:block; } #healthWrap { bottom:145px; width:150px; } #crosshair { display:none; } .logo { font-size:48px; } .top-left { left:10px;top:10px; } .top-right { right:10px;top:10px; } .panel { min-width:170px;padding:7px 9px; } #mission b { font-size:12px; } #money { font-size:21px; } }
